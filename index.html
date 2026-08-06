@@ -2,71 +2,321 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>L-GAV Lernspiel</title>
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Interaktives Lernspiel zum Landes-Gesamtarbeitsvertrag des Gastgewerbes"
+    >
+
+    <title>L-GAV Mission</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-<header>
+<header class="topbar">
+    <div class="topbar-content">
+        <div>
+            <p class="eyebrow">Interaktiver Lernauftrag</p>
+            <h1>L-GAV Mission</h1>
+        </div>
 
-<h1>🏨 L-GAV Lernspiel</h1>
-
-<h2>Der erste Arbeitstag von Lusia und Nils</h2>
-
+        <div class="header-icon" aria-hidden="true">
+            🏨
+        </div>
+    </div>
 </header>
 
-<section id="start">
+<main>
 
-<h3>Willkommen!</h3>
+    <!-- STARTSEITE -->
 
-<p>
+    <section id="startSection" class="screen start-screen">
 
-Lusia und Nils haben ihre erste Stelle in einer Hotelküche begonnen.
+        <div class="hero">
 
-Während ihrer ersten Arbeitswochen erleben sie verschiedene Situationen.
+            <div class="hero-text">
+                <span class="label">Hotel Alpenblick</span>
 
-Hilf ihnen, die richtigen Entscheidungen nach dem L-GAV zu treffen.
+                <h2>
+                    Der erste Arbeitstag von Lusia und Nils
+                </h2>
 
-</p>
+                <p>
+                    Lusia und Nils beginnen ihre neuen Stellen in einer
+                    Hotelküche. Dabei begegnen ihnen verschiedene Fragen
+                    zu Lohn, Arbeitszeit, Ferien und weiteren Regelungen
+                    des L-GAV.
+                </p>
 
-<button id="startButton">
+                <div class="mission-box">
+                    <h3>Deine Mission</h3>
 
-Mission starten
+                    <p>
+                        Hilf Lusia und Nils, zehn Situationen aus ihrem
+                        Berufsalltag richtig zu beurteilen.
+                    </p>
+                </div>
 
-</button>
+                <button id="startButton" class="primary-button">
+                    Mission starten
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
 
-</section>
+            <div class="character-scene" aria-label="Lusia und Nils in einer Hotelküche">
 
-<section id="overview" style="display:none;">
+                <div class="hotel-symbol">
+                    🏨
+                </div>
 
-<h2>Aufgabenübersicht</h2>
+                <div class="characters">
 
-<div id="questionList">
+                    <div class="character-card">
+                        <div class="character-avatar">
+                            👩‍🍳
+                        </div>
 
-</div>
+                        <strong>Lusia</strong>
+                        <span>Köchin EFZ</span>
+                    </div>
 
-</section>
+                    <div class="character-card">
+                        <div class="character-avatar">
+                            👨‍🍳
+                        </div>
 
-<section id="question" style="display:none;">
+                        <strong>Nils</strong>
+                        <span>Küchenmitarbeiter</span>
+                    </div>
 
-<h2 id="questionTitle"></h2>
+                </div>
 
-<p id="questionText"></p>
+            </div>
 
-<div id="answers"></div>
+        </div>
 
-</section>
+        <div class="rules-grid">
 
-<section id="result" style="display:none;">
+            <article class="rule-card">
+                <span class="rule-icon">🥇</span>
+                <strong>1. Versuch</strong>
+                <span>Goldmedaille</span>
+            </article>
 
-<h2>Mission abgeschlossen!</h2>
+            <article class="rule-card">
+                <span class="rule-icon">🥈</span>
+                <strong>2. Versuch</strong>
+                <span>Silbermedaille</span>
+            </article>
 
-<p id="medals"></p>
+            <article class="rule-card">
+                <span class="rule-icon">🥉</span>
+                <strong>Ab 3. Versuch</strong>
+                <span>Bronzemedaille</span>
+            </article>
 
-</section>
+            <article class="rule-card">
+                <span class="rule-icon">⏳</span>
+                <strong>Falsche Antwort</strong>
+                <span>15 Sekunden warten</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- AUFGABENÜBERSICHT -->
+
+    <section id="overviewSection" class="screen hidden">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">Dein Lernfortschritt</p>
+                <h2>Aufgabenübersicht</h2>
+            </div>
+
+            <div id="progressNumber" class="progress-number">
+                0 / 10
+            </div>
+        </div>
+
+        <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Fortschritt"
+            aria-valuemin="0"
+            aria-valuemax="10"
+            aria-valuenow="0"
+        >
+            <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <p class="overview-hint">
+            Wähle eine noch nicht gelöste Situation aus.
+        </p>
+
+        <div id="questionList" class="question-grid"></div>
+
+        <div id="evaluationArea" class="evaluation-area hidden">
+            <button id="evaluationButton" class="primary-button">
+                Schlussauswertung anzeigen
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- FRAGEANSICHT -->
+
+    <section id="questionSection" class="screen hidden">
+
+        <button id="overviewButton" class="text-button">
+            ← Zur Aufgabenübersicht
+        </button>
+
+        <article class="question-card">
+
+            <div class="question-header">
+                <span id="questionNumber" class="question-number">
+                    Aufgabe 1
+                </span>
+
+                <span id="attemptDisplay" class="attempt-display">
+                    1. Versuch
+                </span>
+            </div>
+
+            <h2 id="questionTitle"></h2>
+
+            <div class="situation-box">
+                <span class="situation-label">
+                    Berufliche Situation
+                </span>
+
+                <p id="situationText"></p>
+            </div>
+
+            <h3 id="questionText"></h3>
+
+            <div id="answersContainer" class="answers-container"></div>
+
+
+            <!-- COUNTDOWN -->
+
+            <div id="timerArea" class="timer-area hidden">
+
+                <div
+                    id="timerCircle"
+                    class="timer-circle"
+                    style="--timer-progress: 100%;"
+                >
+                    <div class="timer-inner">
+                        <span id="timerNumber">15</span>
+                        <small>Sekunden</small>
+                    </div>
+                </div>
+
+                <div class="timer-message">
+                    <h3>Noch nicht richtig</h3>
+
+                    <p>
+                        Überlege nochmals und prüfe die Aussagen genau.
+                        Danach kannst du die Frage erneut beantworten.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- RICHTIGE ANTWORT -->
+
+            <div id="correctArea" class="correct-area hidden">
+
+                <div id="earnedMedal" class="earned-medal">
+                    🥇
+                </div>
+
+                <h3>Richtig beantwortet!</h3>
+
+                <p id="explanationText"></p>
+
+                <p id="medalText" class="medal-text"></p>
+
+                <button id="continueButton" class="primary-button">
+                    Weiter zur Übersicht
+                </button>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- AUSWERTUNG -->
+
+    <section id="resultSection" class="screen hidden">
+
+        <article class="result-card">
+
+            <div class="result-trophy">
+                🏆
+            </div>
+
+            <p class="eyebrow">Mission abgeschlossen</p>
+
+            <h2>Deine Schlussauswertung</h2>
+
+            <p id="resultMessage" class="result-message"></p>
+
+            <div class="medal-results">
+
+                <div class="result-medal-card gold-result">
+                    <span>🥇</span>
+                    <strong id="goldCount">0</strong>
+                    <small>Gold</small>
+                </div>
+
+                <div class="result-medal-card silver-result">
+                    <span>🥈</span>
+                    <strong id="silverCount">0</strong>
+                    <small>Silber</small>
+                </div>
+
+                <div class="result-medal-card bronze-result">
+                    <span>🥉</span>
+                    <strong id="bronzeCount">0</strong>
+                    <small>Bronze</small>
+                </div>
+
+            </div>
+
+            <div class="title-box">
+                <span>Dein Titel</span>
+                <strong id="resultTitle"></strong>
+            </div>
+
+            <button id="restartButton" class="secondary-button">
+                Lernspiel neu starten
+            </button>
+
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    Lernspiel zum Landes-Gesamtarbeitsvertrag des Gastgewerbes
+</footer>
 
 <script src="script.js"></script>
 
