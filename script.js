@@ -346,8 +346,12 @@ function handleCorrectAnswer() {
 // FALSCHE ANTWORT
 // -----------------------------
 
+// -----------------------------
+// FALSCHE ANTWORT
+// -----------------------------
+
 function handleWrongAnswer() {
-    let seconds = 30;
+    let seconds = 15;
 
     const buttons = answersContainer.querySelectorAll("button");
 
@@ -359,8 +363,8 @@ function handleWrongAnswer() {
     feedback.className = "feedback wrong";
 
     feedback.innerHTML =
-        "<h3>Leider falsch</h3>" +
-        "<p>Prüfe die Situation nochmals.</p>" +
+        "<h3>❌ Leider falsch</h3>" +
+        "<p>Überlege dir die Situation nochmals.</p>" +
         "<p>Neuer Versuch in <strong><span id='countdown'>" +
         seconds +
         "</span> Sekunden</strong>.</p>";
