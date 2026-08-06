@@ -1,427 +1,1012 @@
-// -----------------------------
-// FRAGEN UND ANTWORTEN
-// -----------------------------
+"use strict";
+
+/*
+-----------------------------------------
+FRAGEN DES L-GAV-LERNSPIELS
+-----------------------------------------
+correct entspricht dem Index der richtigen
+Antwort. Die Zählung beginnt bei 0.
+*/
 
 const questions = [
     {
-        title: "1. Geltungsbereich",
+        title: "Geltungsbereich des L-GAV",
+
+        shortTitle: "Geltungsbereich",
+
         situation:
-            "Lusia und Nils beginnen ihre Arbeit in der Küche eines Hotels. Nils fragt, ob der L-GAV auch für sie gilt.",
-        question: "Welche Aussage ist richtig?",
+            "Lusia und Nils beginnen ihre Arbeit in der Küche des Hotels Alpenblick. Nils fragt den Küchenchef, ob der L-GAV auch für Mitarbeitende in einer Hotelküche gilt.",
+
+        question:
+            "Welche Auskunft ist richtig?",
+
         answers: [
-            "Der L-GAV gilt nur für grosse Hotelbetriebe.",
-            "Der L-GAV gilt grundsätzlich für gastgewerbliche Betriebe und deren Mitarbeitende.",
-            "Der L-GAV gilt nur für Lernende.",
-            "Der L-GAV gilt nur für Mitarbeitende im Service."
+            "Der L-GAV gilt nur für grosse Hotels mit mehr als 50 Mitarbeitenden.",
+
+            "Der L-GAV gilt grundsätzlich für gastgewerbliche Betriebe und deren Mitarbeitende, sofern keine Ausnahme besteht.",
+
+            "Der L-GAV gilt ausschliesslich für Lernende im Gastgewerbe.",
+
+            "Der L-GAV gilt nur für Mitarbeitende, die im Service tätig sind."
         ],
+
         correct: 1,
+
         explanation:
-            "Richtig: Der L-GAV gilt grundsätzlich für gastgewerbliche Betriebe und deren Mitarbeitende."
+            "Der L-GAV gilt grundsätzlich für gastgewerbliche Betriebe und deren Mitarbeitende. Dazu gehören in der Regel auch Mitarbeitende einer Hotelküche."
     },
+
     {
-        title: "2. Mindestlohn",
+        title: "Mindestlohn",
+
+        shortTitle: "Mindestlohn",
+
         situation:
-            "Lusia hat ihre Lehre als Köchin EFZ abgeschlossen. Eine Kollegin behauptet, der Betrieb könne den Lohn frei bestimmen.",
-        question: "Was antwortest du?",
+            "Lusia hat ihre Ausbildung als Köchin EFZ abgeschlossen. Eine Kollegin behauptet, der Betrieb dürfe den Lohn unabhängig von ihrer Ausbildung frei festlegen.",
+
+        question:
+            "Wie soll Lusia diese Aussage beurteilen?",
+
         answers: [
-            "Der Betrieb darf jeden beliebigen Lohn festlegen.",
-            "Im Gastgewerbe gibt es keine Mindestlöhne.",
-            "Der Mindestlohn richtet sich unter anderem nach Ausbildung und Qualifikation.",
-            "Nur das Alter bestimmt die Höhe des Mindestlohns."
+            "Die Aussage stimmt, weil es im Gastgewerbe keine verbindlichen Mindestlöhne gibt.",
+
+            "Die Aussage stimmt nur bei Mitarbeitenden, die jünger als 25 Jahre sind.",
+
+            "Die Mindestlohnkategorie richtet sich unter anderem nach Ausbildung und beruflicher Qualifikation.",
+
+            "Der Mindestlohn hängt ausschliesslich vom Umsatz des Betriebs ab."
         ],
+
         correct: 2,
+
         explanation:
-            "Richtig: Die Mindestlohnkategorie richtet sich insbesondere nach der Ausbildung und der beruflichen Qualifikation."
+            "Die Mindestlohnkategorie richtet sich insbesondere nach der Ausbildung und der beruflichen Qualifikation der angestellten Person."
     },
+
     {
-        title: "3. 13. Monatslohn",
+        title: "13. Monatslohn",
+
+        shortTitle: "13. Monatslohn",
+
         situation:
-            "Im Dezember fragt Nils, ob er zusätzlich zu seinen Monatslöhnen einen 13. Monatslohn erhält.",
-        question: "Welche Aussage ist richtig?",
+            "Im Dezember fragt sich Nils, ob er zusätzlich zu den zwölf Monatslöhnen einen 13. Monatslohn erhält. Er arbeitet noch nicht während eines ganzen Jahres im Betrieb.",
+
+        question:
+            "Welche Aussage trifft grundsätzlich zu?",
+
         answers: [
-            "Nur Mitarbeitende im Kader erhalten einen 13. Monatslohn.",
-            "Der 13. Monatslohn ist immer freiwillig.",
-            "Grundsätzlich besteht Anspruch auf einen anteilsmässigen 13. Monatslohn.",
-            "Der Anspruch entsteht erst nach fünf Dienstjahren."
+            "Nur Mitarbeitende mit einer Kaderfunktion erhalten einen 13. Monatslohn.",
+
+            "Der 13. Monatslohn ist vollständig freiwillig.",
+
+            "Es besteht grundsätzlich Anspruch auf einen anteilsmässigen 13. Monatslohn.",
+
+            "Der Anspruch entsteht erst nach fünf vollständig geleisteten Dienstjahren."
         ],
+
         correct: 2,
+
         explanation:
-            "Richtig: Mitarbeitende haben grundsätzlich Anspruch auf einen anteilsmässigen 13. Monatslohn."
+            "Mitarbeitende haben grundsätzlich Anspruch auf einen 13. Monatslohn. Bei einem unvollständigen Arbeitsjahr wird dieser anteilsmässig berechnet."
     },
+
     {
-        title: "4. Ferien",
+        title: "Ferienanspruch",
+
+        shortTitle: "Ferien",
+
         situation:
-            "Lusia plant ihre Sommerferien und möchte wissen, wie viele Ferienwochen ihr grundsätzlich zustehen.",
-        question: "Welche Antwort ist richtig?",
+            "Lusia plant ihre Sommerferien. Eine Kollegin erklärt ihr, im Gastgewerbe seien grundsätzlich nur vier Ferienwochen vorgesehen.",
+
+        question:
+            "Welche Auskunft ist korrekt?",
+
         answers: [
-            "Vier Wochen",
-            "Fünf Wochen",
-            "Sechs Wochen",
-            "Der Betrieb entscheidet ohne Vorgaben."
+            "Lusia hat grundsätzlich Anspruch auf vier Ferienwochen.",
+
+            "Lusia hat grundsätzlich Anspruch auf fünf Ferienwochen.",
+
+            "Lusia hat grundsätzlich Anspruch auf sechs Ferienwochen.",
+
+            "Die Anzahl Ferienwochen wird vollständig durch den Betrieb bestimmt."
         ],
+
         correct: 1,
+
         explanation:
-            "Richtig: Der L-GAV sieht grundsätzlich fünf Wochen Ferien pro Jahr vor."
+            "Der L-GAV sieht grundsätzlich einen Ferienanspruch von fünf Wochen pro Jahr vor."
     },
+
     {
-        title: "5. Arbeitszeit",
+        title: "Wöchentliche Arbeitszeit",
+
+        shortTitle: "Arbeitszeit",
+
         situation:
-            "Wegen mehrerer Bankette arbeitet Nils während einiger Wochen sehr lange. Er überprüft deshalb seine Arbeitszeit.",
-        question: "Welche Aussage beschreibt die Regelung grundsätzlich richtig?",
+            "Wegen mehrerer Bankette arbeitet Nils während einiger Wochen besonders lange. Er möchte wissen, von welcher durchschnittlichen Wochenarbeitszeit der L-GAV grundsätzlich ausgeht.",
+
+        question:
+            "Welche Aussage ist richtig?",
+
         answers: [
             "Die durchschnittliche Wochenarbeitszeit beträgt grundsätzlich 35 Stunden.",
+
             "Die durchschnittliche Wochenarbeitszeit beträgt grundsätzlich 40 Stunden.",
+
             "Die durchschnittliche Wochenarbeitszeit beträgt grundsätzlich 42 Stunden.",
-            "Im Gastgewerbe gibt es keine Regelung zur Arbeitszeit."
+
+            "Im Gastgewerbe gibt es keine Regelung zur wöchentlichen Arbeitszeit."
         ],
+
         correct: 2,
+
         explanation:
-            "Richtig: Die durchschnittliche wöchentliche Arbeitszeit beträgt grundsätzlich 42 Stunden. Für bestimmte Betriebe können besondere Regelungen gelten."
+            "Die durchschnittliche wöchentliche Arbeitszeit beträgt grundsätzlich 42 Stunden. Für bestimmte Betriebsarten können besondere Regelungen gelten."
     },
+
     {
-        title: "6. Überstunden",
+        title: "Überstunden",
+
+        shortTitle: "Überstunden",
+
         situation:
-            "Nach einem grossen Anlass arbeitet Lusia vier Stunden länger als geplant.",
-        question: "Was geschieht grundsätzlich mit diesen Überstunden?",
+            "Nach einer grossen Hochzeitsfeier arbeitet Lusia vier Stunden länger als im Einsatzplan vorgesehen. Der Küchenchef erklärt ihr, diese Stunden würden automatisch verfallen.",
+
+        question:
+            "Wie ist die Situation grundsätzlich zu beurteilen?",
+
         answers: [
-            "Sie verfallen automatisch.",
-            "Sie müssen grundsätzlich kompensiert oder gemäss den Regeln entschädigt werden.",
-            "Sie werden grundsätzlich nie bezahlt.",
-            "Ein Anspruch entsteht erst ab zehn Überstunden."
+            "Der Küchenchef hat recht, weil einzelne Überstunden immer verfallen.",
+
+            "Überstunden müssen grundsätzlich kompensiert oder gemäss den geltenden Regeln entschädigt werden.",
+
+            "Überstunden werden im Gastgewerbe grundsätzlich nie bezahlt oder kompensiert.",
+
+            "Ein Anspruch entsteht erst, wenn mindestens zehn Überstunden erreicht wurden."
         ],
+
         correct: 1,
+
         explanation:
-            "Richtig: Überstunden müssen grundsätzlich durch Freizeit ausgeglichen oder entsprechend entschädigt werden."
+            "Überstunden müssen grundsätzlich durch Freizeit ausgeglichen oder nach den geltenden Bestimmungen entschädigt werden."
     },
+
     {
-        title: "7. Krankheit",
+        title: "Krankheit und Lohn",
+
+        shortTitle: "Krankheit",
+
         situation:
-            "Lusia erkrankt an einer Grippe und kann mehrere Tage nicht zur Arbeit erscheinen.",
-        question: "Welche Aussage trifft grundsätzlich zu?",
+            "Lusia erkrankt an einer Grippe und kann während mehrerer Tage nicht arbeiten. Sie hat ihre Arbeitsunfähigkeit ordnungsgemäss gemeldet.",
+
+        question:
+            "Welche Aussage trifft grundsätzlich zu?",
+
         answers: [
-            "Ab dem ersten Krankheitstag entfällt der Lohn vollständig.",
-            "Nur Lernende erhalten bei Krankheit weiterhin Lohn.",
-            "Der Betrieb darf frei entscheiden, ob er Lohn bezahlt.",
-            "Es besteht grundsätzlich Anspruch auf eine Lohnfortzahlung nach den geltenden Regeln."
+            "Ab dem ersten Krankheitstag entfällt ihr Lohn vollständig.",
+
+            "Nur Lernende erhalten bei Krankheit weiterhin Leistungen.",
+
+            "Der Betrieb entscheidet ohne Vorgaben, ob er während der Krankheit etwas bezahlt.",
+
+            "Es besteht grundsätzlich Anspruch auf Lohnfortzahlung beziehungsweise auf Leistungen der Krankentaggeldversicherung."
         ],
+
         correct: 3,
+
         explanation:
-            "Richtig: Bei Krankheit besteht grundsätzlich Anspruch auf eine Lohnfortzahlung beziehungsweise Leistungen der Krankentaggeldversicherung."
+            "Bei einer unverschuldeten Arbeitsunfähigkeit besteht grundsätzlich ein Anspruch auf Lohnfortzahlung beziehungsweise auf Leistungen der Krankentaggeldversicherung."
     },
+
     {
-        title: "8. Feiertage",
+        title: "Bezahlte Feiertage",
+
+        shortTitle: "Feiertage",
+
         situation:
-            "Vor Weihnachten vergleichen Lusia und Nils ihre Einsatzpläne und sprechen über bezahlte Feiertage.",
-        question: "Welche Aussage ist richtig?",
+            "Vor Weihnachten vergleichen Lusia und Nils ihre Einsatzpläne. Nils ist unsicher, wie viele bezahlte Feiertage der L-GAV grundsätzlich vorsieht.",
+
+        question:
+            "Welche Auskunft ist richtig?",
+
         answers: [
-            "Der L-GAV sieht sechs bezahlte Feiertage pro Jahr vor.",
-            "Es gibt grundsätzlich zwölf bezahlte Feiertage.",
-            "Feiertage werden im Gastgewerbe nie bezahlt.",
-            "Bezahlte Feiertage gelten nur für Vollzeitmitarbeitende."
+            "Der L-GAV sieht grundsätzlich sechs bezahlte Feiertage pro Jahr vor.",
+
+            "Der L-GAV sieht grundsätzlich zwölf bezahlte Feiertage pro Jahr vor.",
+
+            "Im Gastgewerbe werden Feiertage grundsätzlich nie bezahlt.",
+
+            "Bezahlte Feiertage gelten ausschliesslich für Vollzeitmitarbeitende."
         ],
+
         correct: 0,
+
         explanation:
-            "Richtig: Der L-GAV sieht grundsätzlich sechs bezahlte Feiertage pro Jahr vor."
+            "Der L-GAV sieht grundsätzlich sechs bezahlte Feiertage pro Jahr vor."
     },
+
     {
-        title: "9. Arbeitsvertrag",
+        title: "Inhalt des Arbeitsvertrags",
+
+        shortTitle: "Arbeitsvertrag",
+
         situation:
-            "Eine Kollegin möchte ihren Vertrag unterschreiben, ohne ihn genau zu lesen. Lusia rät ihr, die wichtigsten Angaben zu kontrollieren.",
-        question: "Welche Antwort ist richtig?",
+            "Eine neue Kollegin möchte ihren Vertrag unterschreiben, ohne ihn genau zu prüfen. Lusia empfiehlt ihr, zuerst die wesentlichen Anstellungsbedingungen zu kontrollieren.",
+
+        question:
+            "Welche Aussage ist richtig?",
+
         answers: [
-            "Im Arbeitsvertrag muss nur der Monatslohn stehen.",
-            "Im Arbeitsvertrag müssen nur die Ferien geregelt sein.",
-            "Im Arbeitsvertrag müssen wesentliche Anstellungsbedingungen festgehalten sein.",
-            "Ein Arbeitsvertrag benötigt keine Angaben zur Anstellung."
+            "Im Arbeitsvertrag muss ausschliesslich der Monatslohn festgehalten werden.",
+
+            "Im Arbeitsvertrag müssen nur der Ferienanspruch und die Feiertage geregelt werden.",
+
+            "Wesentliche Anstellungsbedingungen müssen im Arbeitsvertrag klar festgehalten werden.",
+
+            "Ein Arbeitsvertrag benötigt keine Angaben zu Funktion, Lohn oder Beginn der Anstellung."
         ],
+
         correct: 2,
+
         explanation:
-            "Richtig: Wesentliche Anstellungsbedingungen wie Funktion, Lohn und Beginn der Anstellung müssen klar geregelt sein."
+            "Im Arbeitsvertrag müssen die wesentlichen Anstellungsbedingungen klar geregelt sein. Dazu gehören beispielsweise Funktion, Lohn und Beginn des Arbeitsverhältnisses."
     },
+
     {
-        title: "10. Kontrolle",
+        title: "Kontrolle des L-GAV",
+
+        shortTitle: "Kontrolle",
+
         situation:
-            "Der Küchenchef erzählt, dass der Betrieb kontrolliert werden kann. Nils möchte wissen, wer die Einhaltung des L-GAV überprüft.",
-        question: "Welche Stelle ist dafür zuständig?",
+            "Der Küchenchef erzählt, dass der Betrieb auf die Einhaltung des L-GAV kontrolliert werden kann. Nils möchte wissen, welche Stelle dafür zuständig ist.",
+
+        question:
+            "Welche Antwort ist richtig?",
+
         answers: [
-            "Das Steueramt",
-            "Die Polizei",
+            "Das kantonale Steueramt",
+
+            "Die örtliche Polizei",
+
             "Die Gemeindeverwaltung",
+
             "Die Paritätische Landeskommission"
         ],
+
         correct: 3,
+
         explanation:
-            "Richtig: Die Paritätische Landeskommission kontrolliert die Einhaltung des L-GAV."
+            "Die Paritätische Landeskommission kontrolliert die Einhaltung des L-GAV und kann entsprechende Kontrollen durchführen."
     }
 ];
 
-// -----------------------------
-// SPIELSTAND
-// -----------------------------
 
-let currentQuestion = null;
+/*
+-----------------------------------------
+SPIELSTAND
+-----------------------------------------
+*/
 
-// Anzahl Versuche pro Frage
-let attempts = new Array(questions.length).fill(0);
+let currentQuestionIndex = null;
 
-// Erreichte Medaille pro Frage
-let medals = new Array(questions.length).fill(null);
+let attempts =
+    new Array(questions.length).fill(0);
 
-// -----------------------------
-// HTML-ELEMENTE
-// -----------------------------
+let medals =
+    new Array(questions.length).fill(null);
 
-const startSection = document.getElementById("start");
-const overviewSection = document.getElementById("overview");
-const questionSection = document.getElementById("question");
-const resultSection = document.getElementById("result");
+let countdownInterval = null;
 
-const startButton = document.getElementById("startButton");
-const questionList = document.getElementById("questionList");
-const questionTitle = document.getElementById("questionTitle");
-const questionText = document.getElementById("questionText");
-const answersContainer = document.getElementById("answers");
-const medalsText = document.getElementById("medals");
 
-// -----------------------------
-// START
-// -----------------------------
+/*
+-----------------------------------------
+HTML-ELEMENTE
+-----------------------------------------
+*/
 
-startButton.addEventListener("click", function () {
-    startSection.style.display = "none";
-    overviewSection.style.display = "block";
+const startSection =
+    document.getElementById("startSection");
 
-    showOverview();
-});
+const overviewSection =
+    document.getElementById("overviewSection");
 
-// -----------------------------
-// FRAGENÜBERSICHT
-// -----------------------------
+const questionSection =
+    document.getElementById("questionSection");
+
+const resultSection =
+    document.getElementById("resultSection");
+
+
+const startButton =
+    document.getElementById("startButton");
+
+const overviewButton =
+    document.getElementById("overviewButton");
+
+const continueButton =
+    document.getElementById("continueButton");
+
+const evaluationButton =
+    document.getElementById("evaluationButton");
+
+const restartButton =
+    document.getElementById("restartButton");
+
+
+const questionList =
+    document.getElementById("questionList");
+
+const evaluationArea =
+    document.getElementById("evaluationArea");
+
+const progressBar =
+    document.getElementById("progressBar");
+
+const progressNumber =
+    document.getElementById("progressNumber");
+
+const progressTrack =
+    document.querySelector(".progress-track");
+
+
+const questionNumber =
+    document.getElementById("questionNumber");
+
+const attemptDisplay =
+    document.getElementById("attemptDisplay");
+
+const questionTitle =
+    document.getElementById("questionTitle");
+
+const situationText =
+    document.getElementById("situationText");
+
+const questionText =
+    document.getElementById("questionText");
+
+const answersContainer =
+    document.getElementById("answersContainer");
+
+
+const timerArea =
+    document.getElementById("timerArea");
+
+const timerCircle =
+    document.getElementById("timerCircle");
+
+const timerNumber =
+    document.getElementById("timerNumber");
+
+
+const correctArea =
+    document.getElementById("correctArea");
+
+const earnedMedal =
+    document.getElementById("earnedMedal");
+
+const explanationText =
+    document.getElementById("explanationText");
+
+const medalText =
+    document.getElementById("medalText");
+
+
+const goldCount =
+    document.getElementById("goldCount");
+
+const silverCount =
+    document.getElementById("silverCount");
+
+const bronzeCount =
+    document.getElementById("bronzeCount");
+
+const resultTitle =
+    document.getElementById("resultTitle");
+
+const resultMessage =
+    document.getElementById("resultMessage");
+
+
+/*
+-----------------------------------------
+HILFSFUNKTION: ANSICHT WECHSELN
+-----------------------------------------
+*/
+
+function showScreen(sectionToShow) {
+
+    const allSections = [
+        startSection,
+        overviewSection,
+        questionSection,
+        resultSection
+    ];
+
+    allSections.forEach(function (section) {
+        section.classList.add("hidden");
+    });
+
+    sectionToShow.classList.remove("hidden");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+/*
+-----------------------------------------
+START
+-----------------------------------------
+*/
+
+startButton.addEventListener(
+    "click",
+    function () {
+        showOverview();
+    }
+);
+
+
+/*
+-----------------------------------------
+ÜBERSICHT ANZEIGEN
+-----------------------------------------
+*/
 
 function showOverview() {
-    overviewSection.style.display = "block";
-    questionSection.style.display = "none";
-    resultSection.style.display = "none";
+
+    stopCountdown();
+
+    showScreen(overviewSection);
 
     questionList.innerHTML = "";
 
-    questions.forEach(function (question, index) {
-        const button = document.createElement("button");
+    questions.forEach(
+        function (question, index) {
 
-        let medalDisplay = "";
+            const button =
+                document.createElement("button");
 
-        if (medals[index] === "gold") {
-            medalDisplay = " 🥇";
-        } else if (medals[index] === "silver") {
-            medalDisplay = " 🥈";
-        } else if (medals[index] === "bronze") {
-            medalDisplay = " 🥉";
+            button.type = "button";
+            button.className = "question-button";
+
+            const medal =
+                medals[index];
+
+            let statusSymbol = "→";
+            let statusText = "Noch nicht gelöst";
+
+            if (medal === "gold") {
+                statusSymbol = "🥇";
+                statusText = "Goldmedaille";
+            }
+
+            if (medal === "silver") {
+                statusSymbol = "🥈";
+                statusText = "Silbermedaille";
+            }
+
+            if (medal === "bronze") {
+                statusSymbol = "🥉";
+                statusText = "Bronzemedaille";
+            }
+
+            button.innerHTML = `
+                <span class="question-index">
+                    ${index + 1}
+                </span>
+
+                <span>
+                    <strong>${question.shortTitle}</strong>
+                    <small>${statusText}</small>
+                </span>
+
+                <span class="question-status">
+                    ${statusSymbol}
+                </span>
+            `;
+
+            if (medal !== null) {
+                button.disabled = true;
+            } else {
+                button.addEventListener(
+                    "click",
+                    function () {
+                        openQuestion(index);
+                    }
+                );
+            }
+
+            questionList.appendChild(button);
         }
+    );
 
-        button.textContent = question.title + medalDisplay;
+    updateProgress();
+}
 
-        if (medals[index] !== null) {
-            button.disabled = true;
-        } else {
-            button.addEventListener("click", function () {
-                openQuestion(index);
-            });
-        }
 
-        questionList.appendChild(button);
-    });
+/*
+-----------------------------------------
+FORTSCHRITT
+-----------------------------------------
+*/
 
-    const solvedQuestions = medals.filter(function (medal) {
-        return medal !== null;
-    }).length;
+function updateProgress() {
+
+    const solvedQuestions =
+        medals.filter(
+            function (medal) {
+                return medal !== null;
+            }
+        ).length;
+
+    const progressPercent =
+        (solvedQuestions / questions.length) * 100;
+
+    progressBar.style.width =
+        progressPercent + "%";
+
+    progressNumber.textContent =
+        solvedQuestions +
+        " / " +
+        questions.length;
+
+    progressTrack.setAttribute(
+        "aria-valuenow",
+        solvedQuestions
+    );
 
     if (solvedQuestions === questions.length) {
-        const resultButton = document.createElement("button");
-        resultButton.textContent = "Auswertung anzeigen";
-
-        resultButton.addEventListener("click", showResult);
-
-        questionList.appendChild(resultButton);
+        evaluationArea.classList.remove("hidden");
+    } else {
+        evaluationArea.classList.add("hidden");
     }
 }
 
-// -----------------------------
-// FRAGE ÖFFNEN
-// -----------------------------
+
+/*
+-----------------------------------------
+FRAGE ÖFFNEN
+-----------------------------------------
+*/
 
 function openQuestion(index) {
-    currentQuestion = index;
 
-    overviewSection.style.display = "none";
-    questionSection.style.display = "block";
+    currentQuestionIndex = index;
 
-    const question = questions[index];
+    stopCountdown();
 
-    questionTitle.textContent = question.title;
+    timerArea.classList.add("hidden");
+    correctArea.classList.add("hidden");
 
-    questionText.innerHTML =
-        "<strong>Situation:</strong><br>" +
-        question.situation +
-        "<br><br><strong>" +
-        question.question +
-        "</strong>";
+    showScreen(questionSection);
+
+    const question =
+        questions[index];
+
+    questionNumber.textContent =
+        "Aufgabe " +
+        (index + 1) +
+        " von " +
+        questions.length;
+
+    updateAttemptDisplay();
+
+    questionTitle.textContent =
+        question.title;
+
+    situationText.textContent =
+        question.situation;
+
+    questionText.textContent =
+        question.question;
 
     showAnswers();
 }
 
-// -----------------------------
-// ANTWORTEN ANZEIGEN
-// -----------------------------
 
-function showAnswers() {
-    answersContainer.innerHTML = "";
+/*
+-----------------------------------------
+VERSUCHSANZEIGE
+-----------------------------------------
+*/
 
-    const question = questions[currentQuestion];
+function updateAttemptDisplay() {
 
-    question.answers.forEach(function (answer, answerIndex) {
-        const button = document.createElement("button");
+    const nextAttempt =
+        attempts[currentQuestionIndex] + 1;
 
-        button.textContent =
-            String.fromCharCode(65 + answerIndex) + ") " + answer;
-
-        button.addEventListener("click", function () {
-            checkAnswer(answerIndex);
-        });
-
-        answersContainer.appendChild(button);
-    });
+    attemptDisplay.textContent =
+        nextAttempt + ". Versuch";
 }
 
-// -----------------------------
-// ANTWORT PRÜFEN
-// -----------------------------
 
-function checkAnswer(selectedAnswer) {
-    attempts[currentQuestion]++;
+/*
+-----------------------------------------
+ANTWORTEN ANZEIGEN
+-----------------------------------------
+*/
 
-    const question = questions[currentQuestion];
+function showAnswers() {
 
-    if (selectedAnswer === question.correct) {
+    timerArea.classList.add("hidden");
+    correctArea.classList.add("hidden");
+
+    answersContainer.classList.remove("hidden");
+    answersContainer.innerHTML = "";
+
+    updateAttemptDisplay();
+
+    const question =
+        questions[currentQuestionIndex];
+
+    question.answers.forEach(
+        function (answer, answerIndex) {
+
+            const button =
+                document.createElement("button");
+
+            button.type = "button";
+            button.className = "answer-button";
+
+            const answerLetter =
+                String.fromCharCode(
+                    65 + answerIndex
+                );
+
+            button.innerHTML = `
+                <span class="answer-letter">
+                    ${answerLetter}
+                </span>
+
+                <span>
+                    ${answer}
+                </span>
+            `;
+
+            button.addEventListener(
+                "click",
+                function () {
+                    checkAnswer(answerIndex);
+                }
+            );
+
+            answersContainer.appendChild(button);
+        }
+    );
+}
+
+
+/*
+-----------------------------------------
+ANTWORT PRÜFEN
+-----------------------------------------
+*/
+
+function checkAnswer(selectedAnswerIndex) {
+
+    attempts[currentQuestionIndex] += 1;
+
+    const currentQuestion =
+        questions[currentQuestionIndex];
+
+    if (
+        selectedAnswerIndex ===
+        currentQuestion.correct
+    ) {
         handleCorrectAnswer();
     } else {
         handleWrongAnswer();
     }
 }
 
-// -----------------------------
-// RICHTIGE ANTWORT
-// -----------------------------
+
+/*
+-----------------------------------------
+RICHTIGE ANTWORT
+-----------------------------------------
+*/
 
 function handleCorrectAnswer() {
-    let medal;
-    let medalSymbol;
 
-    if (attempts[currentQuestion] === 1) {
-        medal = "gold";
-        medalSymbol = "🥇 Goldmedaille";
-    } else if (attempts[currentQuestion] === 2) {
-        medal = "silver";
-        medalSymbol = "🥈 Silbermedaille";
+    stopCountdown();
+
+    const numberOfAttempts =
+        attempts[currentQuestionIndex];
+
+    let medalType;
+    let medalSymbol;
+    let medalName;
+
+    if (numberOfAttempts === 1) {
+        medalType = "gold";
+        medalSymbol = "🥇";
+        medalName = "Goldmedaille";
+    } else if (numberOfAttempts === 2) {
+        medalType = "silver";
+        medalSymbol = "🥈";
+        medalName = "Silbermedaille";
     } else {
-        medal = "bronze";
-        medalSymbol = "🥉 Bronzemedaille";
+        medalType = "bronze";
+        medalSymbol = "🥉";
+        medalName = "Bronzemedaille";
     }
 
-    medals[currentQuestion] = medal;
+    medals[currentQuestionIndex] =
+        medalType;
 
-    answersContainer.innerHTML =
-        "<div class='feedback correct'>" +
-        "<h3>Richtig!</h3>" +
-        "<p>" + questions[currentQuestion].explanation + "</p>" +
-        "<p><strong>Du erhältst eine " + medalSymbol + ".</strong></p>" +
-        "<button id='backButton'>Zurück zur Übersicht</button>" +
-        "</div>";
+    answersContainer.classList.add("hidden");
 
-    document
-        .getElementById("backButton")
-        .addEventListener("click", showOverview);
+    timerArea.classList.add("hidden");
+
+    earnedMedal.textContent =
+        medalSymbol;
+
+    explanationText.textContent =
+        questions[currentQuestionIndex]
+            .explanation;
+
+    medalText.textContent =
+        "Du erhältst eine " +
+        medalName +
+        ".";
+
+    correctArea.classList.remove("hidden");
 }
 
-// -----------------------------
-// FALSCHE ANTWORT
-// -----------------------------
 
-// -----------------------------
-// FALSCHE ANTWORT
-// -----------------------------
+/*
+-----------------------------------------
+FALSCHE ANTWORT:
+15-SEKUNDEN-COUNTDOWN
+-----------------------------------------
+*/
 
 function handleWrongAnswer() {
-    let seconds = 15;
 
-    const buttons = answersContainer.querySelectorAll("button");
+    answersContainer
+        .querySelectorAll("button")
+        .forEach(
+            function (button) {
+                button.disabled = true;
+            }
+        );
 
-    buttons.forEach(function (button) {
-        button.disabled = true;
-    });
+    timerArea.classList.remove("hidden");
 
-    const feedback = document.createElement("div");
-    feedback.className = "feedback wrong";
-
-    feedback.innerHTML =
-        "<h3>❌ Leider falsch</h3>" +
-        "<p>Überlege dir die Situation nochmals.</p>" +
-        "<p>Neuer Versuch in <strong><span id='countdown'>" +
-        seconds +
-        "</span> Sekunden</strong>.</p>";
-
-    answersContainer.appendChild(feedback);
-
-    const countdown = setInterval(function () {
-        seconds--;
-
-        const countdownElement = document.getElementById("countdown");
-
-        if (countdownElement) {
-            countdownElement.textContent = seconds;
-        }
-
-        if (seconds <= 0) {
-            clearInterval(countdown);
-            showAnswers();
-        }
-    }, 1000);
+    startCountdown(15);
 }
 
-// -----------------------------
-// SCHLUSSAUSWERTUNG
-// -----------------------------
+
+/*
+-----------------------------------------
+GRAFISCHER COUNTDOWN
+-----------------------------------------
+*/
+
+function startCountdown(totalSeconds) {
+
+    stopCountdown();
+
+    let secondsRemaining =
+        totalSeconds;
+
+    updateTimerDisplay(
+        secondsRemaining,
+        totalSeconds
+    );
+
+    countdownInterval =
+        window.setInterval(
+            function () {
+
+                secondsRemaining -= 1;
+
+                updateTimerDisplay(
+                    secondsRemaining,
+                    totalSeconds
+                );
+
+                if (secondsRemaining <= 0) {
+
+                    stopCountdown();
+
+                    showAnswers();
+                }
+
+            },
+            1000
+        );
+}
+
+
+/*
+-----------------------------------------
+TIMER AKTUALISIEREN
+-----------------------------------------
+*/
+
+function updateTimerDisplay(
+    secondsRemaining,
+    totalSeconds
+) {
+
+    timerNumber.textContent =
+        secondsRemaining;
+
+    const percentage =
+        Math.max(
+            0,
+            (
+                secondsRemaining /
+                totalSeconds
+            ) * 100
+        );
+
+    timerCircle.style.setProperty(
+        "--timer-progress",
+        percentage + "%"
+    );
+}
+
+
+/*
+-----------------------------------------
+COUNTDOWN STOPPEN
+-----------------------------------------
+*/
+
+function stopCountdown() {
+
+    if (countdownInterval !== null) {
+
+        window.clearInterval(
+            countdownInterval
+        );
+
+        countdownInterval = null;
+    }
+}
+
+
+/*
+-----------------------------------------
+AUSWERTUNG
+-----------------------------------------
+*/
 
 function showResult() {
-    overviewSection.style.display = "none";
-    questionSection.style.display = "none";
-    resultSection.style.display = "block";
 
-    const gold = medals.filter(function (medal) {
-        return medal === "gold";
-    }).length;
+    stopCountdown();
 
-    const silver = medals.filter(function (medal) {
-        return medal === "silver";
-    }).length;
+    const gold =
+        medals.filter(
+            function (medal) {
+                return medal === "gold";
+            }
+        ).length;
 
-    const bronze = medals.filter(function (medal) {
-        return medal === "bronze";
-    }).length;
+    const silver =
+        medals.filter(
+            function (medal) {
+                return medal === "silver";
+            }
+        ).length;
+
+    const bronze =
+        medals.filter(
+            function (medal) {
+                return medal === "bronze";
+            }
+        ).length;
+
+    goldCount.textContent = gold;
+    silverCount.textContent = silver;
+    bronzeCount.textContent = bronze;
 
     let title;
+    let message;
 
     if (gold >= 9) {
+
         title = "L-GAV-Profi";
+
+        message =
+            "Ausgezeichnet! Du kannst die wichtigsten Bestimmungen des L-GAV sehr sicher auf berufliche Situationen anwenden.";
+
     } else if (gold >= 6) {
+
         title = "Gastro-Fachperson";
+
+        message =
+            "Sehr gute Arbeit! Du kannst viele typische Situationen aus dem Gastgewerbe korrekt beurteilen.";
+
     } else {
-        title = "L-GAV-Einsteiger";
+
+        title = "L-GAV-Entdeckerin oder L-GAV-Entdecker";
+
+        message =
+            "Mission erfüllt! Wiederhole bei Bedarf einzelne Inhalte und nutze den L-GAV weiterhin als Nachschlagewerk.";
     }
 
-    medalsText.innerHTML =
-        "<strong>Dein Ergebnis</strong><br><br>" +
-        "🥇 Goldmedaillen: " + gold + "<br>" +
-        "🥈 Silbermedaillen: " + silver + "<br>" +
-        "🥉 Bronzemedaillen: " + bronze + "<br><br>" +
-        "<strong>Dein Titel: " + title + "</strong>";
+    resultTitle.textContent =
+        title;
+
+    resultMessage.textContent =
+        message;
+
+    showScreen(resultSection);
 }
+
+
+/*
+-----------------------------------------
+SPIEL NEU STARTEN
+-----------------------------------------
+*/
+
+function restartGame() {
+
+    const confirmation =
+        window.confirm(
+            "Möchtest du alle Medaillen löschen und das Lernspiel neu starten?"
+        );
+
+    if (!confirmation) {
+        return;
+    }
+
+    stopCountdown();
+
+    currentQuestionIndex = null;
+
+    attempts =
+        new Array(questions.length)
+            .fill(0);
+
+    medals =
+        new Array(questions.length)
+            .fill(null);
+
+    showScreen(startSection);
+}
+
+
+/*
+-----------------------------------------
+BUTTON-EVENTS
+-----------------------------------------
+*/
+
+overviewButton.addEventListener(
+    "click",
+    function () {
+
+        if (
+            timerArea.classList
+                .contains("hidden")
+        ) {
+            showOverview();
+        }
+    }
+);
+
+
+continueButton.addEventListener(
+    "click",
+    showOverview
+);
+
+
+evaluationButton.addEventListener(
+    "click",
+    showResult
+);
+
+
+restartButton.addEventListener(
+    "click",
+    restartGame
+);
